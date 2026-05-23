@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Star Gems | Luxury Jewellery Manufacturer Mumbai | 20+ Years</title>
+    <meta name="description" content="New Star Gems — Mumbai's trusted jewellery manufacturer for 20+ years. Specialising in gold, silver, platinum & diamond jewellery. Rings, necklaces, bridal sets & custom designs.">
+    <meta name="keywords" content="jewellery manufacturer Mumbai, gold jewellery wholesale Mumbai, diamond jewellery Mumbai, custom jewellery maker Jogeshwari, platinum rings Mumbai, bridal jewellery wholesale, wholesale jewellery supplier Mumbai">
+    <meta name="author" content="Abdul Rauf Salot — New Star Gems">
+    <link rel="canonical" href="https://www.newstargems.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="New Star Gems | Luxury Jewellery Manufacturer Mumbai">
+    <meta property="og:description" content="20+ years of craftsmanship. Gold, silver, platinum & diamond jewellery. Hand-to-hand delivery. Call +91 99301 19482.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.newstargems.com/">
+    <meta property="og:image" content="og-image.jpg">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="New Star Gems | Jewellery Manufacturer Mumbai">
+    <meta name="twitter:description" content="Premium jewellery craftsmanship from Jogeshwari West, Mumbai. 20+ years experience. 24/7 availability.">
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "New Star Gems",
+        "description": "Luxury jewellery manufacturer and wholesale supplier in Mumbai with 20+ years of experience. Specialising in gold, silver, platinum and diamond jewellery.",
+        "url": "https://www.newstargems.com",
+        "telephone": "+919930119482",
+        "email": "newstargems2003@gmail.com",
+        "founder": {
+            "@type": "Person",
+            "name": "Abdul Rauf Salot"
+        },
+        "foundingDate": "2003",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jogeshwari West",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "addressCountry": "IN"
+        },
+        "openingHours": "Mo-Su 00:00-23:59",
+        "priceRange": "$$$$",
+        "image": "og-image.jpg",
+        "sameAs": []
+    }
+    </script>
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        white: '#FDFAF7',
+                        cream: '#F5EDE3',
+                        blush: '#F2E4DC',
+                        rose: '#B76E79',
+                        'rose-light': '#D4A0A8',
+                        'rose-dark': '#8E4D57',
+                        champagne: '#E8C9B0',
+                        charcoal: '#2C2C2C',
+                        grey: '#7A7A7A',
+                        'grey-light': '#E8E0D8'
+                    },
+                    fontFamily: {
+                        heading: ['Cormorant Garamond', 'serif'],
+                        body: ['Jost', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CDNs -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox@3.2.0/dist/css/glightbox.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox@3.2.0/dist/js/glightbox.min.js"></script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Jost', sans-serif; background: #FDFAF7; color: #2C2C2C; overflow-x: hidden; }
+        h1,h2,h3,h4,h5,h6 { font-family: 'Cormorant Garamond', serif; }
+
+        /* Rose Gold Shimmer Text */
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        .shimmer-text {
+            background: linear-gradient(90deg, #8E4D57 0%, #D4A0A8 25%, #B76E79 40%, #E8C9B0 50%, #B76E79 60%, #D4A0A8 75%, #8E4D57 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: shimmer 4s ease-in-out infinite;
+        }
+
+        /* Page Loader */
+        #loader {
+            position: fixed; inset: 0; background: #FDFAF7; z-index: 10000;
+            display: flex; align-items: center; justify-content: center;
+            flex-direction: column;
+        }
+        @keyframes spin-ring {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .loader-ring {
+            width: 64px; height: 64px;
+            border: 2px solid #E8E0D8;
+            border-top: 2px solid #B76E79;
+            border-radius: 50%;
+            animation: spin-ring 1.2s linear infinite;
+        }
+        .loader-text {
+            margin-top: 1rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 0.875rem;
+            letter-spacing: 0.2em;
+            color: #B76E79;
+            text-transform: uppercase;
+        }
+
+        /* Nav link animation */
+        .nav-link { position: relative; }
+        .nav-link::after {
+            content: '';
+            position: absolute; bottom: -4px; left: 0;
+            width: 0; height: 1px;
+            background: #B76E79;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+
+        /* Card hover lift */
+        .card-hover {
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(183,110,121,0.15);
+        }
+
+        /* Rose pulse for call button */
+        @keyframes pulse-rose {
+            0% { box-shadow: 0 0 0 0 rgba(183,110,121,0.5); }
+            70% { box-shadow: 0 0 0 14px rgba(183,110,121,0); }
+            100% { box-shadow: 0 0 0 0 rgba(183,110,121,0); }
+        }
+        .pulse-rose { animation: pulse-rose 2s infinite; }
+
+        /* WhatsApp pulse */
+        @keyframes pulse-wa {
+            0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
+            70% { box-shadow: 0 0 0 14px rgba(37,211,102,0); }
+            100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+        }
+        .pulse-wa { animation: pulse-wa 2s infinite; }
+
+        /* Scroll indicator bounce */
+        @keyframes bounce-gentle {
+            0%, 100% { transform: translateY(0); opacity: 1; }
+            50% { transform: translateY(8px); opacity: 0.7; }
+        }
+        .bounce-indicator { animation: bounce-gentle 2s ease-in-out infinite; }
+
+        /* Floating sparkle */
+        @keyframes float-sparkle {
+            0%, 100% { transform: translateY(0) translateX(0) scale(1); opacity: 0; }
+            10% { opacity: 1; }
+            50% { transform: translateY(-60px) translateX(20px) scale(1.2); opacity: 0.8; }
+            100% { transform: translateY(-120px) translateX(-10px) scale(0.5); opacity: 0; }
+        }
+        .sparkle {
+            position: absolute;
+            width: 6px; height: 6px;
+            background: #B76E79;
+            clip-path: polygon(50% 0%, 62% 35%, 98% 35%, 68% 57%, 78% 92%, 50% 70%, 22% 92%, 32% 57%, 2% 35%, 38% 35%);
+            animation: float-sparkle 3s ease-in-out infinite;
+        }
+
+        /* Mobile menu overlay */
+        #mobile-menu {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+        #mobile-menu.open {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        /* Smooth parallax on hero */
+        .hero-bg { will-change: transform; }
+
+        /* Ornament SVG animation */
+        @keyframes draw-line {
+            from { stroke-dashoffset: 200; }
+            to { stroke-dashoffset: 0; }
+        }
+        .ornament-line {
+            stroke-dasharray: 200;
+            animation: draw-line 1.5s ease forwards;
+        }
+
+        /* Swiper custom pagination */
+        .swiper-pagination-bullet { background: #B76E79 !important; }
+        .swiper-pagination-bullet-active { background: #8E4D57 !important; }
+
+        /* GLightbox overrides */
+        .glightbox-open .gl-overlay { background: rgba(44,44,44,0.92); }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== PAGE LOADER ==================== -->
+    <div id="loader">
+        <div class="loader-ring"></div>
+        <p class="loader-text">New Star Gems</p>
+    </div>
+
+    <!-- ==================== STICKY HEADER ==================== -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm border-b border-grey-light transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex items-center justify-between py-4" role="navigation" aria-label="Main Navigation">
+                <!-- Logo -->
+                <a href="index.html" class="text-left">
+                    <span class="block text-2xl sm:text-3xl font-heading font-semibold tracking-wider shimmer-text">NEW STAR GEMS</span>
+                    <span class="block text-[0.6rem] sm:text-[0.7rem] tracking-[0.15em] text-rose-light uppercase font-body -mt-1">Sona wahi jo New Star Gems de</span>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-sm font-medium tracking-wide text-rose active">Home</a>
+                    <a href="catalogue.html" class="nav-link text-sm font-medium tracking-wide text-charcoal hover:text-rose transition-colors">Catalogue</a>
+                    <a href="portfolio.html" class="nav-link text-sm font-medium tracking-wide text-charcoal hover:text-rose transition-colors">Portfolio</a>
+                    <a href="about.html" class="nav-link text-sm font-medium tracking-wide text-charcoal hover:text-rose transition-colors">About</a>
+                    <a href="services.html" class="nav-link text-sm font-medium tracking-wide text-charcoal hover:text-rose transition-colors">Services</a>
+                    <a href="contact.html" class="nav-link text-sm font-medium tracking-wide text-charcoal hover:text-rose transition-colors">Contact</a>
+                    <a href="tel:+919930119482" class="ml-4 inline-block bg-rose text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-rose-dark transition-colors">
+                        <i class="fas fa-phone mr-1"></i> Call Now
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <button id="menu-toggle" class="lg:hidden p-2 text-charcoal focus:outline-none ml-4" aria-label="Open menu">
+                    <div class="space-y-1.5">
+                        <span class="block w-6 h-0.5 bg-charcoal transition-all duration-300 origin-center"></span>
+                        <span class="block w-6 h-0.5 bg-charcoal transition-opacity duration-300"></span>
+                        <span class="block w-6 h-0.5 bg-charcoal transition-all duration-300 origin-center"></span>
+                    </div>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay (full-screen) -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-cream flex flex-col items-center justify-center">
+        <button id="menu-close" class="absolute top-5 right-5 p-2 text-charcoal text-2xl" aria-label="Close menu">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="index.html" class="nav-link font-heading text-2xl text-rose py-3">Home</a>
+        <a href="catalogue.html" class="nav-link font-heading text-2xl text-charcoal py-3 hover:text-rose transition-colors">Catalogue</a>
+        <a href="portfolio.html" class="nav-link font-heading text-2xl text-charcoal py-3 hover:text-rose transition-colors">Portfolio</a>
+        <a href="about.html" class="nav-link font-heading text-2xl text-charcoal py-3 hover:text-rose transition-colors">About</a>
+        <a href="services.html" class="nav-link font-heading text-2xl text-charcoal py-3 hover:text-rose transition-colors">Services</a>
+        <a href="contact.html" class="nav-link font-heading text-2xl text-charcoal py-3 hover:text-rose transition-colors">Contact</a>
+        <a href="tel:+919930119482" class="mt-6 inline-block border-2 border-rose text-charcoal font-medium text-lg px-10 py-3 rounded-full hover:bg-rose hover:text-white transition-all">
+            <i class="fas fa-phone mr-2"></i> Call Now
+        </a>
+    </div>
+
+    <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+        <!-- Hero Background Image -->
+        <div class="absolute inset-0 hero-bg">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1920&q=80" alt="Luxury gold and diamond jewellery display" class="w-full h-full object-cover" loading="eager">
+            <!-- Cream gradient overlay (left lighter for text readability) -->
+            <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/75 via-40% to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#F5EDE3]/30 to-transparent"></div>
+        </div>
+
+        <!-- Floating Sparkles -->
+        <div class="sparkle hidden sm:block" style="top:30%;left:20%;animation-delay:0s;"></div>
+        <div class="sparkle hidden sm:block" style="top:50%;left:65%;animation-delay:1s;"></div>
+        <div class="sparkle hidden sm:block" style="top:25%;left:80%;animation-delay:2s;"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 w-full">
+            <div class="max-w-2xl">
+                <!-- Est line -->
+                <p id="hero-line1" class="text-[0.7rem] sm:text-sm tracking-[0.3em] uppercase text-rose-light mb-5 font-body opacity-0">
+                    — Est. 2003 · Mumbai —
+                </p>
+
+                <!-- SVG Ornament Diamond -->
+                <svg id="hero-ornament" class="w-16 h-3 mb-5 opacity-0" viewBox="0 0 64 12" fill="none" aria-hidden="true">
+                    <line x1="0" y1="6" x2="24" y2="6" stroke="#D4A0A8" stroke-width="0.5" class="ornament-line"/>
+                    <path d="M32 2 L36 6 L32 10 L28 6Z" fill="#B76E79" opacity="0.7"/>
+                    <line x1="40" y1="6" x2="64" y2="6" stroke="#D4A0A8" stroke-width="0.5" class="ornament-line" style="animation-delay:0.3s;"/>
+                </svg>
+
+                <!-- Brand Name -->
+                <h1 id="hero-line2" class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-semibold leading-tight shimmer-text mb-3 opacity-0">
+                    New Star Gems
+                </h1>
+
+                <!-- Tagline -->
+                <p id="hero-line3" class="text-lg sm:text-xl md:text-2xl font-heading italic text-charcoal/80 mb-3 opacity-0">
+                    "Sona wahi jo New Star Gems de"
+                </p>
+
+                <!-- Description -->
+                <p id="hero-line4" class="text-sm sm:text-base font-body text-grey max-w-md mb-10 leading-relaxed opacity-0">
+                    Mumbai's finest jewellery craftsmen · 20+ years of gold, silver, platinum &amp; diamond excellence
+                </p>
+
+                <!-- CTA Buttons -->
+                <div id="hero-ctas" class="flex flex-wrap items-center gap-4 opacity-0">
+                    <a href="catalogue.html" class="inline-block bg-rose text-white font-medium text-sm tracking-wide px-8 py-4 rounded-full hover:bg-rose-dark transition-colors hover:shadow-lg">
+                        Explore Catalogue
+                    </a>
+                    <a href="portfolio.html" class="inline-block border-2 border-rose text-charcoal font-medium text-sm tracking-wide px-8 py-4 rounded-full hover:bg-rose hover:text-white transition-all">
+                        View Our Work
+                    </a>
+                    <a href="tel:+919930119482" class="inline-flex items-center gap-2 bg-rose-dark text-white font-medium text-sm tracking-wide px-8 py-4 rounded-full hover:bg-[#6e3a44] transition-colors">
+                        <i class="fas fa-phone text-xs"></i> Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 bounce-indicator">
+            <svg class="w-5 h-8 text-rose" viewBox="0 0 20 32" fill="none" aria-hidden="true">
+                <rect x="1" y="1" width="18" height="30" rx="9" ry="9" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="10" cy="10" r="2" fill="currentColor"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== STATS BAR ==================== -->
+    <section class="bg-cream border-y border-grey-light" id="stats-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x-0">
+                <div class="flex flex-col items-center" data-aos="fade-up" data-aos-delay="0">
+                    <span class="counter text-3xl md:text-4xl font-heading font-semibold text-rose" data-target="20">0</span>
+                    <span class="text-[0.65rem] font-body tracking-widest uppercase text-grey mt-1">Years of Experience</span>
+                </div>
+                <div class="flex flex-col items-center" data-aos="fade-up" data-aos-delay="100">
+                    <span class="counter text-3xl md:text-4xl font-heading font-semibold text-rose" data-target="10000">0</span>
+                    <span class="text-[0.65rem] font-body tracking-widest uppercase text-grey mt-1">Pieces Crafted</span>
+                </div>
+                <div class="flex flex-col items-center" data-aos="fade-up" data-aos-delay="200">
+                    <span class="counter text-3xl md:text-4xl font-heading font-semibold text-rose" data-target="500">0</span>
+                    <span class="text-[0.65rem] font-body tracking-widest uppercase text-grey mt-1">Happy Clients</span>
+                </div>
+                <div class="flex flex-col items-center" data-aos="fade-up" data-aos-delay="300">
+                    <span class="text-3xl md:text-4xl font-heading font-semibold text-rose">24/7</span>
+                    <span class="text-[0.65rem] font-body tracking-widest uppercase text-grey mt-1">Availability</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BRAND STORY ==================== -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-10 lg:gap-16 items-center">
+                <!-- Text Column -->
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-heading font-semibold text-charcoal mb-6 leading-snug">
+                        Craftsmanship Passed<br><span class="shimmer-text">Through Generations</span>
+                    </h2>
+                    <p class="font-body text-charcoal leading-relaxed mb-6">
+                        For over two decades, New Star Gems has been the trusted name for jewellery businesses and connoisseurs across Mumbai and beyond. Founded by Abdul Rauf Salot, we bring unmatched expertise in gold, silver, platinum, and diamond jewellery — from classic mangalsutras to bespoke solitaire rings. Every piece we create is a story of precision, passion, and pure artistry.
+                    </p>
+                    <blockquote class="border-l-2 border-rose pl-5 mb-8">
+                        <p class="shimmer-text text-lg md:text-xl font-heading italic leading-relaxed">
+                            "When quality matters, New Star Gems delivers — hand to hand."
+                        </p>
+                    </blockquote>
+                    <a href="about.html" class="inline-flex items-center text-rose hover:text-rose-dark transition-colors font-medium text-sm tracking-wide group">
+                        <span>Our Story</span>
+                        <svg class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 16 16" stroke="currentColor"><path d="M4 8h8m0 0l-3-3m3 3l-3 3" stroke-width="1.5"/></svg>
+                    </a>
+                </div>
+                <!-- Image Column -->
+                <div class="relative flex justify-center" data-aos="fade-left">
+                    <div class="absolute w-40 h-40 sm:w-52 sm:h-52 bg-blush/60 rounded-full -top-4 -right-4 sm:-right-8 -z-10"></div>
+                    <div class="absolute w-24 h-24 sm:w-32 sm:h-32 bg-champagne/40 rounded-full -bottom-3 -left-3 sm:-left-6 -z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1602173574767-376076540685?w=700&q=80" alt="Gold ring being hand-crafted by a jeweller" class="rounded-2xl border-2 border-rose-light shadow-lg w-full max-w-md" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COLLECTIONS ==================== -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-heading font-semibold text-charcoal mb-3">Our Collections</h2>
+            <svg class="w-16 h-3 mx-auto mb-4" viewBox="0 0 64 12" fill="none" aria-hidden="true">
+                <line x1="0" y1="6" x2="24" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+                <path d="M32 2 L36 6 L32 10 L28 6Z" fill="#B76E79" opacity="0.7"/>
+                <line x1="40" y1="6" x2="64" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+            </svg>
+            <p class="font-body text-grey max-w-xl mx-auto mb-12 leading-relaxed">Discover our curated range of premium jewellery — each collection crafted with decades of expertise.</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-5">
+                <!-- Card 1: Rings -->
+                <a href="catalogue.html" class="group relative overflow-hidden rounded-2xl border border-grey-light card-hover" data-aos="fade-up" data-aos-delay="0">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&q=80" alt="Rings and Bands collection" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/60 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-xl font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">Rings &amp; Bands</span>
+                    </div>
+                </a>
+                <!-- Card 2: Necklaces -->
+                <a href="catalogue.html" class="group relative overflow-hidden rounded-2xl border border-grey-light card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc465f?w=500&q=80" alt="Necklaces and Pendants collection" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/60 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-xl font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">Necklaces &amp; Pendants</span>
+                    </div>
+                </a>
+                <!-- Card 3: Earrings -->
+                <a href="catalogue.html" class="group relative overflow-hidden rounded-2xl border border-grey-light card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500&q=80" alt="Earrings collection" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/60 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-xl font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">Earrings</span>
+                    </div>
+                </a>
+                <!-- Card 4: Bracelets -->
+                <a href="catalogue.html" class="group relative overflow-hidden rounded-2xl border border-grey-light card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500&q=80" alt="Bracelets and Bangles collection" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/60 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-xl font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">Bracelets &amp; Bangles</span>
+                    </div>
+                </a>
+                <!-- Card 5: Men's -->
+                <a href="catalogue.html" class="group relative overflow-hidden rounded-2xl border border-grey-light card-hover" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1609042890394-633f7bfaa8ee?w=500&q=80" alt="Men's jewellery collection" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/60 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-xl font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">Men's Jewellery</span>
+                    </div>
+                </a>
+                <!-- Card 6: Bridal -->
+                <a href="catalogue.html" class="group relative overflow-hidden rounded-2xl border border-grey-light card-hover" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1586977900467-388f72b37a2a?w=500&q=80" alt="Custom and Bridal jewellery collection" class="w-full aspect-square object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/60 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-xl font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">Custom &amp; Bridal</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="py-16 md:py-24 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-heading font-semibold text-charcoal mb-3">The New Star Gems Difference</h2>
+            <svg class="w-16 h-3 mx-auto mb-4" viewBox="0 0 64 12" fill="none" aria-hidden="true">
+                <line x1="0" y1="6" x2="24" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+                <path d="M32 2 L36 6 L32 10 L28 6Z" fill="#B76E79" opacity="0.7"/>
+                <line x1="40" y1="6" x2="64" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+            </svg>
+            <p class="font-body text-grey max-w-xl mx-auto mb-12 leading-relaxed">What makes hundreds of jewellery businesses trust us, year after year.</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8">
+                <div class="flex flex-col items-center" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full border-2 border-rose mb-4 flex items-center justify-center text-rose bg-white">
+                        <i class="fas fa-gem text-xl"></i>
+                    </div>
+                    <h3 class="font-heading text-lg sm:text-xl font-semibold text-charcoal mb-2 text-center">20+ Years Expertise</h3>
+                    <p class="text-sm text-grey font-body leading-relaxed text-center max-w-xs">Two decades of mastery in every piece we craft</p>
+                </div>
+                <div class="flex flex-col items-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full border-2 border-rose mb-4 flex items-center justify-center text-rose bg-white">
+                        <i class="fas fa-handshake text-xl"></i>
+                    </div>
+                    <h3 class="font-heading text-lg sm:text-xl font-semibold text-charcoal mb-2 text-center">Hand-to-Hand Delivery</h3>
+                    <p class="text-sm text-grey font-body leading-relaxed text-center max-w-xs">Personal delivery you can trust, every time</p>
+                </div>
+                <div class="flex flex-col items-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full border-2 border-rose mb-4 flex items-center justify-center text-rose bg-white">
+                        <i class="fas fa-clock text-xl"></i>
+                    </div>
+                    <h3 class="font-heading text-lg sm:text-xl font-semibold text-charcoal mb-2 text-center">Available 24/7</h3>
+                    <p class="text-sm text-grey font-body leading-relaxed text-center max-w-xs">All 7 days, whenever you need us</p>
+                </div>
+                <div class="flex flex-col items-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full border-2 border-rose mb-4 flex items-center justify-center text-rose bg-white">
+                        <i class="fas fa-crown text-xl"></i>
+                    </div>
+                    <h3 class="font-heading text-lg sm:text-xl font-semibold text-charcoal mb-2 text-center">All Metals &amp; Stones</h3>
+                    <p class="text-sm text-grey font-body leading-relaxed text-center max-w-xs">Gold, silver, platinum, diamonds &amp; more</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO PREVIEW ==================== -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-heading font-semibold text-charcoal mb-3">Our Craft in Detail</h2>
+                <svg class="w-16 h-3 mx-auto mb-4" viewBox="0 0 64 12" fill="none" aria-hidden="true">
+                    <line x1="0" y1="6" x2="24" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+                    <path d="M32 2 L36 6 L32 10 L28 6Z" fill="#B76E79" opacity="0.7"/>
+                    <line x1="40" y1="6" x2="64" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+                </svg>
+                <p class="font-body text-grey max-w-xl mx-auto leading-relaxed">Click any image to view it in full detail.</p>
+            </div>
+
+            <!-- Masonry grid using CSS columns -->
+            <div class="columns-1 sm:columns-2 lg:columns-3 gap-5 [column-fill:_balance]">
+                <!-- Portfolio Item 1 -->
+                <a class="gl-light group relative overflow-hidden rounded-2xl break-inside-avoid mb-5 card-hover block" href="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=1600&q=90" data-gallery="portfolio">
+                    <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&q=80" alt="Gold ring portrait" class="w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/40 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">View Detail</span>
+                    </div>
+                </a>
+                <!-- Portfolio Item 2 -->
+                <a class="gl-light group relative overflow-hidden rounded-2xl break-inside-avoid mb-5 card-hover block" href="https://images.unsplash.com/photo-1596944924616-7b3c75d5b218?w=1600&q=90" data-gallery="portfolio">
+                    <img src="https://images.unsplash.com/photo-1596944924616-7b3c75d5b218?w=600&q=80" alt="Diamond necklace detail" class="w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/40 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">View Detail</span>
+                    </div>
+                </a>
+                <!-- Portfolio Item 3 -->
+                <a class="gl-light group relative overflow-hidden rounded-2xl break-inside-avoid mb-5 card-hover block" href="https://images.unsplash.com/photo-1600721391776-b5cd0e0048f9?w=1600&q=90" data-gallery="portfolio">
+                    <img src="https://images.unsplash.com/photo-1600721391776-b5cd0e0048f9?w=600&q=80" alt="Elegant pearl earrings" class="w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/40 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">View Detail</span>
+                    </div>
+                </a>
+                <!-- Portfolio Item 4 -->
+                <a class="gl-light group relative overflow-hidden rounded-2xl break-inside-avoid mb-5 card-hover block" href="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=1600&q=90" data-gallery="portfolio">
+                    <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=600&q=80" alt="Platinum ring closeup" class="w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/40 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">View Detail</span>
+                    </div>
+                </a>
+                <!-- Portfolio Item 5 -->
+                <a class="gl-light group relative overflow-hidden rounded-2xl break-inside-avoid mb-5 card-hover block" href="https://images.unsplash.com/photo-1617038220119-d33151085b0a?w=1600&q=90" data-gallery="portfolio">
+                    <img src="https://images.unsplash.com/photo-1617038220119-d33151085b0a?w=600&q=80" alt="Bridal jewellery set" class="w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/40 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">View Detail</span>
+                    </div>
+                </a>
+                <!-- Portfolio Item 6 -->
+                <a class="gl-light group relative overflow-hidden rounded-2xl break-inside-avoid mb-5 card-hover block" href="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=1600&q=90" data-gallery="portfolio">
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&q=80" alt="Gold bangles display" class="w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                    <div class="absolute inset-0 bg-rose-dark/0 group-hover:bg-rose-dark/40 transition-all duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-heading opacity-0 group-hover:opacity-100 transition-opacity duration-300">View Detail</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="text-center mt-10">
+                <a href="portfolio.html" class="inline-flex items-center text-rose hover:text-rose-dark transition-colors font-medium text-sm tracking-wide group">
+                    <span>Explore Full Portfolio</span>
+                    <svg class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 16 16" stroke="currentColor"><path d="M4 8h8m0 0l-3-3m3 3l-3 3" stroke-width="1.5"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="py-16 md:py-24 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-heading font-semibold text-charcoal mb-3">What Our Clients Say</h2>
+                <svg class="w-16 h-3 mx-auto mb-4" viewBox="0 0 64 12" fill="none" aria-hidden="true">
+                    <line x1="0" y1="6" x2="24" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+                    <path d="M32 2 L36 6 L32 10 L28 6Z" fill="#B76E79" opacity="0.7"/>
+                    <line x1="40" y1="6" x2="64" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+                </svg>
+            </div>
+
+            <!-- Swiper Carousel -->
+            <div class="swiper testimonials-swiper pb-14">
+                <div class="swiper-wrapper">
+                    <!-- Testimonial 1 -->
+                    <article class="swiper-slide">
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 h-full border border-grey-light">
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                            </div>
+                            <p class="font-body text-charcoal leading-relaxed mb-6 text-sm">"New Star Gems has supplied our showroom for 12 years. Consistent quality, timely delivery, and the hand-to-hand service means we always know exactly who is handling our orders."</p>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center flex-shrink-0">
+                                    <span class="text-rose font-heading font-semibold text-sm">RK</span>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-semibold text-charcoal text-sm">Rajesh Kumar</p>
+                                    <p class="text-xs text-grey">Dadar, Mumbai</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Testimonial 2 -->
+                    <article class="swiper-slide">
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 h-full border border-grey-light">
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                            </div>
+                            <p class="font-body text-charcoal leading-relaxed mb-6 text-sm">"Their custom bridal sets are unmatched. Abdul Rauf bhai personally oversees every piece. We've referred dozens of clients and everyone comes back for more."</p>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center flex-shrink-0">
+                                    <span class="text-rose font-heading font-semibold text-sm">SP</span>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-semibold text-charcoal text-sm">Sunil Patil</p>
+                                    <p class="text-xs text-grey">Andheri, Mumbai</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Testimonial 3 -->
+                    <article class="swiper-slide">
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 h-full border border-grey-light">
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star-half-alt text-champagne"></i>
+                            </div>
+                            <p class="font-body text-charcoal leading-relaxed mb-6 text-sm">"Best wholesale supplier in Jogeshwari. They deliver exactly as promised, and the pricing for bulk orders is very competitive. A truly reliable partner."</p>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center flex-shrink-0">
+                                    <span class="text-rose font-heading font-semibold text-sm">FA</span>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-semibold text-charcoal text-sm">Farhan Ahmed</p>
+                                    <p class="text-xs text-grey">Bandra, Mumbai</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Testimonial 4 -->
+                    <article class="swiper-slide">
+                        <div class="bg-white rounded-2xl p-6 sm:p-8 h-full border border-grey-light">
+                            <div class="flex items-center gap-1 mb-4">
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                                <i class="fas fa-star text-champagne"></i>
+                            </div>
+                            <p class="font-body text-charcoal leading-relaxed mb-6 text-sm">"We needed 200 matching pieces for our wedding store launch. New Star Gems delivered every single one on time with impeccable quality. Highly recommended."</p>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center flex-shrink-0">
+                                    <span class="text-rose font-heading font-semibold text-sm">MA</span>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-semibold text-charcoal text-sm">Meera Agarwal</p>
+                                    <p class="text-xs text-grey">South Mumbai</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="swiper-pagination mt-6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA BANNER ==================== -->
+    <section class="py-16 md:py-20 bg-gradient-to-r from-rose via-rose to-rose-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-heading font-semibold text-white mb-4 leading-tight">
+                Ready to Elevate Your<br>Jewellery Collection?
+            </h2>
+            <p class="text-white/80 font-body max-w-xl mx-auto mb-8 leading-relaxed">
+                Contact us today for bulk enquiries, custom orders, and trade partnerships.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <a href="tel:+919930119482" class="inline-flex items-center gap-2 border-2 border-white text-white font-medium text-sm tracking-wide px-8 py-4 rounded-full hover:bg-white hover:text-rose-dark transition-all">
+                    <i class="fas fa-phone text-xs"></i> Call Now: +91 99301 19482
+                </a>
+                <a href="https://wa.me/919930119482" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#25D366] text-white font-medium text-sm tracking-wide px-8 py-4 rounded-full hover:bg-[#1da851] transition-colors">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MAP / LOCATION ==================== -->
+    <section class="py-16 md:py-24 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-heading font-semibold text-charcoal mb-3">Visit Us in Jogeshwari West, Mumbai</h2>
+                <svg class="w-16 h-3 mx-auto mb-4" viewBox="0 0 64 12" fill="none" aria-hidden="true">
+                    <line x1="0" y1="6" x2="24" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+                    <path d="M32 2 L36 6 L32 10 L28 6Z" fill="#B76E79" opacity="0.7"/>
+                    <line x1="40" y1="6" x2="64" y2="6" stroke="#D4A0A8" stroke-width="0.5"/>
+                </svg>
+            </div>
+            <!-- Embedded Map -->
+            <div class="rounded-2xl overflow-hidden border-2 border-grey-light mb-8">
+                <iframe src="https://www.google.com/maps?q=Jogeshwari+West,+Mumbai,+Maharashtra&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="New Star Gems location on Google Maps"></iframe>
+            </div>
+            <!-- Address Card -->
+            <div class="max-w-lg mx-auto">
+                <div class="bg-white rounded-2xl p-8 border-2 border-rose-light text-center">
+                    <div class="w-12 h-12 rounded-full bg-blush flex items-center justify-center mx-auto mb-4 text-rose">
+                        <i class="fas fa-map-marker-alt text-xl"></i>
+                    </div>
+                    <h3 class="font-heading text-2xl font-semibold text-charcoal mb-2">New Star Gems</h3>
+                    <p class="text-charcoal font-body mb-1">Jogeshwari West, Mumbai, Maharashtra</p>
+                    <p class="text-grey font-body text-sm mb-6">Open 24/7, All 7 Days</p>
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                        <a href="tel:+919930119482" class="inline-flex items-center justify-center gap-2 bg-rose text-white font-medium text-sm px-6 py-3 rounded-full hover:bg-rose-dark transition-colors">
+                            <i class="fas fa-phone text-xs"></i> Call Now
+                        </a>
+                        <a href="https://maps.google.com/?q=Jogeshwari+West+Mumbai+Maharashtra" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 border-2 border-rose text-rose font-medium text-sm px-6 py-3 rounded-full hover:bg-rose hover:text-white transition-all">
+                            <i class="fas fa-directions text-xs"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-cream border-t border-grey-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <!-- Logo + Tagline -->
+            <div class="text-center mb-10">
+                <span class="block text-2xl sm:text-3xl font-heading font-semibold tracking-wider shimmer-text">NEW STAR GEMS</span>
+                <span class="block text-xs tracking-[0.15em] text-rose-light uppercase mt-1">Sona wahi jo New Star Gems de</span>
+            </div>
+
+            <!-- 3-Column Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+                <!-- Quick Links -->
+                <div class="text-center md:text-left">
+                    <h4 class="font-heading text-lg font-semibold text-charcoal mb-4">Quick Links</h4>
+                    <ul class="space-y-2 font-body text-charcoal">
+                        <li><a href="index.html" class="hover:text-rose transition-colors">Home</a></li>
+                        <li><a href="catalogue.html" class="hover:text-rose transition-colors">Catalogue</a></li>
+                        <li><a href="portfolio.html" class="hover:text-rose transition-colors">Portfolio</a></li>
+                        <li><a href="about.html" class="hover:text-rose transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-rose transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-rose transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="text-center md:text-left">
+                    <h4 class="font-heading text-lg font-semibold text-charcoal mb-4">Contact</h4>
+                    <ul class="space-y-2 font-body text-charcoal">
+                        <li><i class="fas fa-phone w-4 mr-2 text-rose"></i> <a href="tel:+919930119482" class="hover:text-rose transition-colors">+91 99301 19482</a></li>
+                        <li><i class="fas fa-envelope w-4 mr-2 text-rose"></i> <a href="mailto:newstargems2003@gmail.com" class="hover:text-rose transition-colors">newstargems2003@gmail.com</a></li>
+                        <li><i class="fas fa-map-marker-alt w-4 mr-2 text-rose"></i> Jogeshwari West, Mumbai</li>
+                        <li><i class="fas fa-clock w-4 mr-2 text-rose"></i> 24/7, Every Day</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="text-center md:text-left">
+                    <h4 class="font-heading text-lg font-semibold text-charcoal mb-4">Follow Us</h4>
+                    <div class="flex flex-wrap justify-center md:justify-start gap-3">
+                        <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full border border-rose text-rose flex items-center justify-center hover:bg-rose hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full border border-rose text-rose flex items-center justify-center hover:bg-rose hover:text-white transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="YouTube" class="w-10 h-10 rounded-full border border-rose text-rose flex items-center justify-center hover:bg-rose hover:text-white transition-colors"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Twitter / X" class="w-10 h-10 rounded-full border border-rose text-rose flex items-center justify-center hover:bg-rose hover:text-white transition-colors"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://wa.me/919930119482" aria-label="WhatsApp" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-rose text-rose flex items-center justify-center hover:bg-rose hover:text-white transition-colors"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://maps.google.com/?q=New+Star+Gems+Jogeshwari+West+Mumbai" aria-label="Google Maps" target="_blank" rel="noopener" class="w-10 h-10 rounded-full border border-rose text-rose flex items-center justify-center hover:bg-rose hover:text-white transition-colors"><i class="fas fa-map-marker-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-12 pt-6 border-t border-rose-light/30 text-center">
+                <p class="text-sm text-charcoal">&copy; 2026 New Star Gems. All Rights Reserved. | Abdul Rauf Salot</p>
+                <p class="text-xs text-grey mt-1">Serving Mumbai &amp; India for 20+ Years</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING BUTTONS ==================== -->
+    <!-- Call Button (rose gold) -->
+    <a href="tel:+919930119482" aria-label="Call New Star Gems" class="fixed bottom-[5.5rem] right-5 z-50 w-14 h-14 bg-rose rounded-full flex items-center justify-center text-white shadow-lg hover:bg-rose-dark transition-colors pulse-rose">
+        <i class="fas fa-phone text-lg"></i>
+    </a>
+    <!-- WhatsApp Button (green) -->
+    <a href="https://wa.me/919930119482" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center text-white shadow-lg hover:bg-[#1da851] transition-colors pulse-wa">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script>
+        // Init AOS
+        AOS.init({ duration: 800, once: true, offset: 40 });
+
+        // Init GLightbox
+        const lightbox = GLightbox({
+            selector: '.gl-light',
+            touchNavigation: true,
+            loop: true
+        });
+
+        // Page Loader - fades after 1.5s via GSAP
+        window.addEventListener('load', () => {
+            gsap.to('#loader', {
+                opacity: 0,
+                duration: 0.8,
+                delay: 0.7,
+                onComplete: () => {
+                    document.getElementById('loader').style.display = 'none';
+                    document.body.style.overflow = '';
+                    animateHero();
+                }
+            });
+        });
+        document.body.style.overflow = 'hidden';
+
+        // Hero Animation with GSAP
+        function animateHero() {
+            const tl = gsap.timeline();
+            tl.to('#hero-line1', { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out' })
+              .to('#hero-ornament', { opacity: 1, y: 0, duration: 0.4, ease: 'power2.out' }, '-=0.2')
+              .to('#hero-line2', { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }, '-=0.1')
+              .to('#hero-line3', { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out' }, '-=0.4')
+              .to('#hero-line4', { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out' }, '-=0.3')
+              .to('#hero-ctas', { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out' }, '-=0.2');
+        }
+
+        // GSAP ScrollTrigger for parallax hero
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.to('.hero-bg', {
+            yPercent: 15,
+            ease: 'none',
+            scrollTrigger: {
+                trigger: '#hero',
+                start: 'top top',
+                end: 'bottom top',
+                scrub: true
+            }
+        });
+
+        // Sticky Header Shadow
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('shadow-md', window.scrollY > 50);
+        });
+
+        // Mobile Menu
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const bars = menuToggle.querySelectorAll('span');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        });
+        menuClose.addEventListener('click', () => {
+            mobileMenu.classList.remove('open');
+            document.body.style.overflow = '';
+        });
+        document.querySelectorAll('#mobile-menu > a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('open');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // Scroll Counter Animation
+        const counters = document.querySelectorAll('.counter');
+        const counterObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const target = parseInt(el.dataset.target);
+                    const duration = 2000;
+                    const startTime = performance.now();
+
+                    function update(now) {
+                        const progress = Math.min((now - startTime) / duration, 1);
+                        const eased = 1 - Math.pow(1 - progress, 3);
+                        const current = Math.floor(eased * target);
+
+                        let display;
+                        if (target >= 1000 && target % 1000 === 0) {
+                            const kVal = (current / 1000);
+                            if (target === 10000) {
+                                display = kVal >= 10 ? '10K+' : (kVal < 1 ? current + '+' : Math.floor(kVal * 10) + 'K+');
+                            } else {
+                                display = current.toLocaleString() + '+';
+                            }
+                        } else {
+                            display = current + '+';
+                        }
+                        el.textContent = display;
+
+                        if (progress < 1) requestAnimationFrame(update);
+                    }
+                    requestAnimationFrame(update);
+                    obs.unobserve(el);
+                }
+            });
+        }, { threshold: 0.5 });
+        counters.forEach(c => counterObserver.observe(c));
+
+        // Testimonials Swiper
+        new Swiper('.testimonials-swiper', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            pagination: { el: '.swiper-pagination', clickable: true },
+            autoplay: { delay: 5000, disableOnInteraction: false },
+            breakpoints: {
+                640: { slidesPerView: 2, spaceBetween: 24 },
+                1024: { slidesPerView: 3, spaceBetween: 28 }
+            }
+        });
+    </script>
+</body>
+</html>
